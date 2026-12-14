@@ -4,6 +4,8 @@
 
 [Descargar código y traducción](https://github.com/kaoskinkae/DiffMerge-es/archive/refs/heads/main.zip) · [Guía en castellano](GUIA.md) · [Spanish catalog](es.po) · [Original releases](https://github.com/sourcegear/diffmerge/releases)
 
+**[Submitted to SourceGear for review · issue #15](https://github.com/sourcegear/diffmerge/issues/15)** on 14 December 2026. [Download the submitted catalog and integration ZIP](https://github.com/user-attachments/files/36305113/DiffMerge-es-catalogo.zip). Official inclusion is pending.
+
 ## Choose your workflow
 
 | Goal | Use |
