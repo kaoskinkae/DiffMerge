@@ -1,0 +1,2010 @@
+# Spanish translation for SourceGear DiffMerge · GPL-3.0
+# kaoskinkae, 2026
+
+msgid ""
+msgstr "Project-Id-Version: DiffMerge 5.0.0-dev\nLanguage: es\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Reference View (Files as Loaded)"
+msgstr "Vista de referencia (archivos originales)"
+
+msgid "&Open Folder Diff..."
+msgstr "Comparar &carpetas…"
+
+msgid "Open Folders"
+msgstr "Abrir carpetas"
+
+msgid "Open new folder diff window"
+msgstr "Abrir una comparación de carpetas en otra ventana"
+
+msgid "Open Folder Window"
+msgstr "Abrir ventana de carpetas"
+
+msgid "Open File Diff...\tCtrl+O"
+msgstr "Comparar archivos…\tCtrl+O"
+
+msgid "Open Diff"
+msgstr "Comparar"
+
+msgid "Open new 2-way file diff window"
+msgstr "Comparar dos archivos en otra ventana"
+
+msgid "Open Diff Window"
+msgstr "Abrir comparación"
+
+msgid "Open File Merge...\tCtrl+Shift+O"
+msgstr "Fusionar archivos…\tCtrl+Shift+O"
+
+msgid "Open Merge"
+msgstr "Fusionar"
+
+msgid "Open new 3-way file merge window"
+msgstr "Abrir una fusión de tres archivos en otra ventana"
+
+msgid "Open Merge Window"
+msgstr "Abrir fusión"
+
+msgid "&Reload\tCtrl+R"
+msgstr "&Recargar\tCtrl+R"
+
+msgid "Reload the files/folders in this window from disk"
+msgstr "Volver a cargar desde el disco los archivos o carpetas de esta ventana"
+
+msgid "&Save\tCtrl+S"
+msgstr "&Guardar\tCtrl+S"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save the file edit panel or re-export the folder window to a file"
+msgstr "Guardar el panel de edición o volver a exportar la comparación de carpetas"
+
+msgid "Save File"
+msgstr "Guardar archivo"
+
+msgid "Save &As..."
+msgstr "Guardar &como…"
+
+msgid "Save the file edit panel or export the folder window to a new file"
+msgstr "Guardar el panel de edición o exportar las carpetas a otro archivo"
+
+msgid "Save A&ll\tCtrl+Shift+S"
+msgstr "Guardar &todo\tCtrl+Shift+S"
+
+msgid "Save A&ll"
+msgstr "Guardar &todo"
+
+msgid "Save the edit panels in all file windows."
+msgstr "Guardar los cambios de todas las ventanas de archivos"
+
+msgid "&Close Window\tAlt+F4"
+msgstr "&Cerrar ventana\tAlt+F4"
+
+msgid "&Close Window\tCtrl+W"
+msgstr "&Cerrar ventana\tCtrl+W"
+
+msgid "Close this window"
+msgstr "Cerrar esta ventana"
+
+msgid "E&xit\tAlt+X"
+msgstr "&Salir\tAlt+X"
+
+msgid "Quit"
+msgstr "Salir"
+
+msgid "Close all windows and exit"
+msgstr "Cerrar todas las ventanas y salir"
+
+msgid "&Undo\tCtrl+Z"
+msgstr "&Deshacer\tCtrl+Z"
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Undo the last edit"
+msgstr "Deshacer la última edición"
+
+msgid "&Redo\tCtrl+Y"
+msgstr "&Rehacer\tCtrl+Y"
+
+msgid "&Redo\tCtrl+Shift+Z"
+msgstr "&Rehacer\tCtrl+Shift+Z"
+
+msgid "Redo"
+msgstr "Rehacer"
+
+msgid "Redo the last edit"
+msgstr "Rehacer la última edición"
+
+msgid "Cu&t\tCtrl+X"
+msgstr "Cor&tar\tCtrl+X"
+
+msgid "Cut"
+msgstr "Cortar"
+
+msgid "Cut the selection to the clipboard"
+msgstr "Cortar la selección y colocarla en el portapapeles"
+
+msgid "&Copy\tCtrl+C"
+msgstr "&Copiar\tCtrl+C"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copy the selection to the clipboard"
+msgstr "Copiar la selección al portapapeles"
+
+msgid "&Paste\tCtrl+V"
+msgstr "&Pegar\tCtrl+V"
+
+msgid "Paste"
+msgstr "Pegar"
+
+msgid "Paste from the clipboard"
+msgstr "Pegar desde el portapapeles"
+
+msgid "Select A&ll\tCtrl+A"
+msgstr "Seleccionar &todo\tCtrl+A"
+
+msgid "Select the entire file"
+msgstr "Seleccionar todo el archivo"
+
+msgid "&Next Change\tF7"
+msgstr "Cambio &siguiente\tF7"
+
+msgid "&Next Change"
+msgstr "Cambio &siguiente"
+
+msgid "Next Change"
+msgstr "Cambio siguiente"
+
+msgid "Jump to the next change"
+msgstr "Ir al cambio siguiente"
+
+msgid "Jump to the next change (Alt+Down)"
+msgstr "Ir al cambio siguiente (Alt+Abajo)"
+
+msgid "Jump to the next change (Command+Option+Down)"
+msgstr "Ir al cambio siguiente (Comando+Opción+Abajo)"
+
+msgid "P&revious Change\tShift+F7"
+msgstr "Cambio &anterior\tShift+F7"
+
+msgid "P&revious Change"
+msgstr "Cambio &anterior"
+
+msgid "Previous Change"
+msgstr "Cambio anterior"
+
+msgid "Jump to the previous change"
+msgstr "Ir al cambio anterior"
+
+msgid "Jump to the previous change (Alt+Up)"
+msgstr "Ir al cambio anterior (Alt+Arriba)"
+
+msgid "Jump to the previous change (Command+Option+Up)"
+msgstr "Ir al cambio anterior (Comando+Opción+Arriba)"
+
+msgid "Ne&xt Conflict\tF8"
+msgstr "Conflicto si&guiente\tF8"
+
+msgid "Ne&xt Conflict"
+msgstr "Conflicto si&guiente"
+
+msgid "Next Conflict"
+msgstr "Conflicto siguiente"
+
+msgid "Jump to the next conflict"
+msgstr "Ir al conflicto siguiente"
+
+msgid "Pre&vious Conflict\tShift+F8"
+msgstr "Conflicto a&nterior\tShift+F8"
+
+msgid "Pre&vious Conflict"
+msgstr "Conflicto a&nterior"
+
+msgid "Previous Conflict"
+msgstr "Conflicto anterior"
+
+msgid "Jump to the previous conflict"
+msgstr "Ir al conflicto anterior"
+
+msgid "&Merge to Center Panel..."
+msgstr "&Fusionar en el panel central…"
+
+msgid "Auto Merge"
+msgstr "Fusión automática"
+
+msgid "Automatically merge changes to the center panel"
+msgstr "Fusionar los cambios automáticamente en el panel central"
+
+msgid "Merge to center"
+msgstr "Fusionar en el centro"
+
+msgid "&Options..."
+msgstr "&Opciones…"
+
+msgid "Preferences...\tCtrl+,"
+msgstr "Preferencias…\tCtrl+,"
+
+msgid "Open the Options Dialog"
+msgstr "Abrir el cuadro de opciones"
+
+msgid "&Contents...\tF1"
+msgstr "&Contenido…\tF1"
+
+msgid "DiffMerge Help...\tCtrl+?"
+msgstr "Ayuda de DiffMerge…\tCtrl+?"
+
+msgid "Open local DiffMerge Help"
+msgstr "Abrir la ayuda local de DiffMerge"
+
+msgid "Open local DiffMerge PDF Manual"
+msgstr "Abrir el manual local de DiffMerge en PDF"
+
+msgid "&About DiffMerge..."
+msgstr "&Acerca de DiffMerge…"
+
+msgid "About DiffMerge"
+msgstr "Acerca de DiffMerge"
+
+msgid "About this application"
+msgstr "Información de la aplicación"
+
+msgid "&Compare Selected Files"
+msgstr "Comparar archivos &seleccionados"
+
+msgid "Compare Files"
+msgstr "Comparar archivos"
+
+msgid "Compare selected file pair in new window"
+msgstr "Comparar los dos archivos seleccionados en otra ventana"
+
+msgid "Compare Selected Files"
+msgstr "Comparar archivos seleccionados"
+
+msgid "Compare &Selected Folders"
+msgstr "Comparar &carpetas seleccionadas"
+
+msgid "Compare Folders"
+msgstr "Comparar carpetas"
+
+msgid "Compare selected folder pair in new window"
+msgstr "Comparar las dos carpetas seleccionadas en otra ventana"
+
+msgid "Compare Selected Folders"
+msgstr "Comparar carpetas seleccionadas"
+
+msgid "Show E&qual"
+msgstr "Mostrar &iguales"
+
+msgid "Show Equal"
+msgstr "Mostrar iguales"
+
+msgid "Show equal"
+msgstr "Mostrar iguales"
+
+msgid "Show &Peerless"
+msgstr "Mostrar &sin pareja"
+
+msgid "Show Peerless"
+msgstr "Mostrar sin pareja"
+
+msgid "Show peerless"
+msgstr "Mostrar sin pareja"
+
+msgid "Show &Folders"
+msgstr "Mostrar &carpetas"
+
+msgid "Show Folders"
+msgstr "Mostrar carpetas"
+
+msgid "Show &Errors"
+msgstr "Mostrar &errores"
+
+msgid "Errors"
+msgstr "Errores"
+
+msgid "Show Errors"
+msgstr "Mostrar errores"
+
+msgid "C&hange Ruleset..."
+msgstr "Cambiar &reglas…"
+
+msgid "Change Ruleset for This Set of Files"
+msgstr "Cambiar las reglas para estos archivos"
+
+msgid "&Print...\tCtrl+P"
+msgstr "&Imprimir…\tCtrl+P"
+
+msgid "Print the Contents of This Window"
+msgstr "Imprimir el contenido de esta ventana"
+
+msgid "Print Pre&view..."
+msgstr "Vista &previa de impresión…"
+
+msgid "Preview Printing"
+msgstr "Vista previa de impresión"
+
+msgid "Pa&ge Setup...\tCtrl+Shift+P"
+msgstr "Configurar &página…\tCtrl+Shift+P"
+
+msgid "Page Setup"
+msgstr "Configurar página"
+
+msgid "Show Equi&valent Files"
+msgstr "Mostrar archivos e&quivalentes"
+
+msgid "Show Equivalent"
+msgstr "Mostrar equivalentes"
+
+msgid "Show equivalent files"
+msgstr "Mostrar archivos equivalentes"
+
+msgid "Show Equivalent Files"
+msgstr "Mostrar archivos equivalentes"
+
+msgid "&Manual Alignment Marker..."
+msgstr "Marcador de &alineación manual…"
+
+msgid "Insert/Delete Manual Alignment Markers"
+msgstr "Añadir o eliminar marcadores de alineación manual"
+
+msgid "Delete All Manual Alignment Markers"
+msgstr "Eliminar todos los marcadores de alineación manual"
+
+msgid "Delete All Manual Alignments Markers on this Page"
+msgstr "Eliminar todos los marcadores de alineación manual de esta página"
+
+msgid "&Find...\tCtrl+F"
+msgstr "&Buscar…\tCtrl+F"
+
+msgid "Find Text Within Documents"
+msgstr "Buscar texto en los documentos"
+
+msgid "Apply Change from Left"
+msgstr "Aplicar cambio desde la izquierda"
+
+msgid "Apply Change from Left (Alt+Right)"
+msgstr "Aplicar cambio desde la izquierda (Alt+Derecha)"
+
+msgid "Apply Change from Left (Command+Option+Right)"
+msgstr "Aplicar cambio desde la izquierda (Comando+Opción+Derecha)"
+
+msgid "Apply Change from Right"
+msgstr "Aplicar cambio desde la derecha"
+
+msgid "Apply Change from Right (Alt+Left)"
+msgstr "Aplicar cambio desde la derecha (Alt+Izquierda)"
+
+msgid "Apply Change from Right (Command+Option+Left)"
+msgstr "Aplicar cambio desde la derecha (Comando+Opción+Izquierda)"
+
+msgid "&Find Previous\tShift+F3"
+msgstr "Buscar &anterior\tShift+F3"
+
+msgid "&Find Previous\tShift+Ctrl+G"
+msgstr "Buscar &anterior\tShift+Ctrl+G"
+
+msgid "&Find Next\tF3"
+msgstr "Buscar &siguiente\tF3"
+
+msgid "&Find Next\tCtrl+G"
+msgstr "Buscar &siguiente\tCtrl+G"
+
+msgid "Find Again Forward"
+msgstr "Volver a buscar hacia delante"
+
+msgid "&Go To Line...\tCtrl+G"
+msgstr "&Ir a la línea…\tCtrl+G"
+
+msgid "&Go To Line..."
+msgstr "&Ir a la línea…"
+
+msgid "Go to Line in Document"
+msgstr "Ir a una línea del documento"
+
+msgid "Split Window &Vertically"
+msgstr "Dividir ventana &verticalmente"
+
+msgid "Split Window Vertically"
+msgstr "Dividir ventana verticalmente"
+
+msgid "Split Window &Horizontally"
+msgstr "Dividir ventana &horizontalmente"
+
+msgid "Split Window Horizontally"
+msgstr "Dividir ventana horizontalmente"
+
+msgid "Registration..."
+msgstr "Registro…"
+
+msgid "Open the Registration Dialog"
+msgstr "Abrir el cuadro de registro"
+
+msgid "Check for Updates..."
+msgstr "Buscar actualizaciones…"
+
+msgid "Check for DiffMerge Updates"
+msgstr "Buscar actualizaciones de DiffMerge"
+
+msgid "Online Help..."
+msgstr "Ayuda en línea…"
+
+msgid "Open web browser to online version of the manual"
+msgstr "Abrir el manual en el navegador"
+
+msgid "To File..."
+msgstr "A un archivo…"
+
+msgid "Write CSV summary of this folder window to a file"
+msgstr "Guardar el resumen de carpetas en CSV"
+
+msgid "Write plain text summary of this folder window to a file"
+msgstr "Guardar el resumen de carpetas como texto sin formato"
+
+msgid "To Clipboard"
+msgstr "Al portapapeles"
+
+msgid "Write plain text summary of this folder window to the clipboard"
+msgstr "Copiar el resumen de carpetas al portapapeles como texto sin formato"
+
+msgid "Shortcut Details..."
+msgstr "Detalles del acceso directo…"
+
+msgid "Opens the Shortcut Details dialog the selected row"
+msgstr "Ver los detalles del acceso directo seleccionado"
+
+msgid "Symlink Details..."
+msgstr "Detalles del enlace simbólico…"
+
+msgid "Opens the Symlink Details dialog the selected row"
+msgstr "Ver los detalles del enlace simbólico seleccionado"
+
+msgid "Use Selection for Find\tCtrl+E"
+msgstr "Usar selección para buscar\tCtrl+E"
+
+msgid "Use current selection as basis for subsequent Find Next or Find Prev commands"
+msgstr "Usar la selección en las búsquedas siguientes y anteriores"
+
+msgid "Write unified text diffs to a file"
+msgstr "Guardar las diferencias en formato unificado"
+
+msgid "Write traditional text diffs to a file"
+msgstr "Guardar las diferencias en formato tradicional"
+
+msgid "Write unified text diffs to the clipboard"
+msgstr "Copiar las diferencias en formato unificado"
+
+msgid "Write traditional text diffs to the clipboard"
+msgstr "Copiar las diferencias en formato tradicional"
+
+msgid "Show Quick-Match Files"
+msgstr "Mostrar archivos con coincidencia rápida"
+
+msgid "Show Quick-Match"
+msgstr "Mostrar coincidencias rápidas"
+
+msgid "Show quick-match files"
+msgstr "Mostrar archivos con coincidencia rápida"
+
+msgid "Write HTML summary of this folder window to a file"
+msgstr "Guardar el resumen de carpetas en HTML"
+
+msgid "Write unified html diffs to a file"
+msgstr "Guardar las diferencias unificadas en HTML"
+
+msgid "Write normal html diffs to a file"
+msgstr "Guardar las diferencias normales en HTML"
+
+msgid "Write side-by-side html diffs to a file"
+msgstr "Guardar las diferencias en paralelo en HTML"
+
+msgid "Select Folders to Compare"
+msgstr "Seleccionar carpetas para comparar"
+
+msgid "&Left Folder"
+msgstr "Carpeta &izquierda"
+
+msgid "&Right Folder"
+msgstr "Carpeta &derecha"
+
+msgid "Select Left Folder"
+msgstr "Seleccionar carpeta izquierda"
+
+msgid "Select Right Folder"
+msgstr "Seleccionar carpeta derecha"
+
+msgid "Select Files to Compare"
+msgstr "Seleccionar archivos para comparar"
+
+msgid "&Left File (for Older or Original Version)"
+msgstr "Archivo &izquierdo (versión anterior u original)"
+
+msgid "&Right File (for Newer or Modified Version)"
+msgstr "Archivo &derecho (versión nueva o modificada)"
+
+msgid "Select Left File (for Older or Original Version)"
+msgstr "Seleccionar archivo izquierdo (versión anterior u original)"
+
+msgid "Select Right File (for Newer or Modified Version)"
+msgstr "Seleccionar archivo derecho (versión nueva o modificada)"
+
+msgid "Select Files to Merge"
+msgstr "Seleccionar archivos para fusionar"
+
+msgid "&Left File (for First Modified or Branched Version)"
+msgstr "Archivo &izquierdo (primera variante)"
+
+msgid "&Center File (for Common Ancestor Version)"
+msgstr "Archivo &central (antecesor común)"
+
+msgid "&Right File (for Second Modified or Branched Version)"
+msgstr "Archivo &derecho (segunda variante)"
+
+msgid "Select Left File (for First Modified or Branched Version)"
+msgstr "Seleccionar archivo izquierdo (primera variante)"
+
+msgid "Select Center File (for Common Ancestor Version)"
+msgstr "Seleccionar archivo central (antecesor común)"
+
+msgid "Select Right File (for Second Modified or Branched Version)"
+msgstr "Seleccionar archivo derecho (segunda variante)"
+
+msgid "Browse..."
+msgstr "Examinar…"
+
+msgid "Swap"
+msgstr "Intercambiar"
+
+msgid "Ruleset: %s"
+msgstr "Reglas: %s"
+
+msgid "  |  Mode: All"
+msgstr "  |  Modo: todo"
+
+msgid "  |  Mode: Diff"
+msgstr "  |  Modo: diferencias"
+
+msgid "  |  Mode: Context"
+msgstr "  |  Modo: contexto"
+
+msgid "  |  Mode: Equal Only"
+msgstr "  |  Modo: solo iguales"
+
+msgid "  |  Unimportant: Hidden"
+msgstr "  |  Sin importancia: oculto"
+
+msgid "  |  Omitted: Hidden"
+msgstr "  |  Omitido: oculto"
+
+msgid "  |  Tab: %d "
+msgstr "  |  Tabulación: %d "
+
+msgid "Pathname[%d] is not a folder. [%s]"
+msgstr "La ruta [%d] no es una carpeta. [%s]"
+
+msgid "Save As"
+msgstr "Guardar como"
+
+msgid "Identical using Exact Match"
+msgstr "Idénticos en la comparación exacta"
+
+msgid "Different using Exact Match"
+msgstr "Distintos en la comparación exacta"
+
+msgid "Left Pathname: %s\n"
+msgstr "Ruta izquierda: %s\n"
+
+msgid "        Timestamp: %s\n"
+msgstr "        Fecha y hora: %s\n"
+
+msgid "Right Pathname: %s\n"
+msgstr "Ruta derecha: %s\n"
+
+msgid "Status: %s\n"
+msgstr "Estado: %s\n"
+
+msgid "Match Result: %s\n"
+msgstr "Resultado de la comparación: %s\n"
+
+msgid "Different using Ruleset: %s / "
+msgstr "Distintos según las reglas: %s / "
+
+msgid "Equivalent using Ruleset: %s / "
+msgstr "Equivalentes según las reglas: %s / "
+
+msgid "Different using Exact Match (Could not auto-detect/process character encoding using Ruleset: %s)."
+msgstr "Distintos en la comparación exacta (no se pudo detectar o procesar la codificación con las reglas %s)."
+
+msgid "Different using Exact Match (File size limit exceeded for ruleset equivalence testing)."
+msgstr "Distintos en la comparación exacta (se supera el tamaño máximo para comprobar la equivalencia por reglas)."
+
+msgid "Different using Exact Match (Error: '%s'  Using Ruleset: %s)."
+msgstr "Distintos en la comparación exacta (error «%s» con las reglas %s)."
+
+msgid "Invalid bytes in file for character encoding '%s'."
+msgstr "El archivo contiene bytes no válidos para la codificación «%s»."
+
+msgid "\n\nCould not open this file for writing.\n\nTry to override file permissions?"
+msgstr "\n\nNo se pudo abrir el archivo para escribir.\n\n¿Intentar modificar los permisos del archivo?"
+
+msgid "Cannot Open File for Writing"
+msgstr "No se puede abrir el archivo para escribir"
+
+msgid "Error!"
+msgstr "Error"
+
+msgid "All 3 files are identical (using raw comparison)."
+msgstr "Los tres archivos son idénticos al comparar los datos sin procesar."
+
+msgid "All 3 files are different (using raw comparison)."
+msgstr "Los tres archivos son distintos al comparar los datos sin procesar."
+
+msgid "\nThere were errors during the raw comparison of the files."
+msgstr "\nSe produjeron errores al comparar los archivos sin procesar."
+
+msgid "There was an error during the raw comparison of the files."
+msgstr "Se produjo un error al comparar los archivos sin procesar."
+
+msgid "The files are different (using raw comparison)."
+msgstr "Los archivos son distintos al comparar los datos sin procesar."
+
+msgid "The files are identical (using raw comparison)."
+msgstr "Los archivos son idénticos al comparar los datos sin procesar."
+
+msgid "left"
+msgstr "izquierda"
+
+msgid "right"
+msgstr "derecha"
+
+msgid "center"
+msgstr "centro"
+
+msgid "Cannot Import File into Unicode!"
+msgstr "No se puede importar el archivo en Unicode."
+
+msgid "\n\nThis window was given /result:<pathname> on the command line.\n"
+msgstr "\n\nEsta ventana recibió /result:<pathname> en la línea de comandos.\n"
+
+msgid "Saving this window will write to the above pathname instead of the file loaded.\n"
+msgstr "Al guardar se escribirá en la ruta anterior en lugar del archivo cargado.\n"
+
+msgid "This feature is used by Vault/Fortress to locate the merge result.\n\n"
+msgstr "Vault/Fortress usa esta función para localizar el resultado de la fusión.\n\n"
+
+msgid "This file is currently open and modified in another window.\n"
+msgstr "Este archivo está abierto y modificado en otra ventana.\n"
+
+msgid "This file is currently open in another window.\n"
+msgstr "Este archivo está abierto en otra ventana.\n"
+
+msgid "\nAre you sure you want to continue?"
+msgstr "\n¿Quieres continuar?"
+
+msgid "Result File Open in Other Window"
+msgstr "Archivo de resultado abierto en otra ventana"
+
+msgid "\n\nThis file has changed on disk since it was loaded.\nAre you sure you want to overwrite it?"
+msgstr "\n\nEl archivo ha cambiado en el disco desde que se cargó.\n¿Quieres sobrescribirlo?"
+
+msgid "File Changed on Disk"
+msgstr "Archivo modificado en el disco"
+
+msgid "This window was given a /result:<pathname> argument on the command line.\n"
+msgstr "Esta ventana recibió el argumento /result:<pathname> en la línea de comandos.\n"
+
+msgid "This argument is used by Vault/Fortress to locate the merge result.\n\n"
+msgstr "Vault/Fortress usa este argumento para localizar el resultado de la fusión.\n\n"
+
+msgid "This 'Save As' operation will override this.\n\n"
+msgstr "La operación «Guardar como» anulará esta opción.\n\n"
+
+msgid "Are you sure that you want to continue?"
+msgstr "¿Quieres continuar?"
+
+msgid "Override /result:<pathname> option?"
+msgstr "¿Anular la opción /result:<pathname>?"
+
+msgid "\n\nThe new pathname is the same as the original.\n\nAre you sure you want continue?"
+msgstr "\n\nLa ruta nueva coincide con la original.\n\n¿Quieres continuar?"
+
+msgid "Same Pathname as Original"
+msgstr "Misma ruta que el original"
+
+msgid "\n\nThis file is open in another window.\n\nPlease select another name."
+msgstr "\n\nEste archivo está abierto en otra ventana.\n\nElige otro nombre."
+
+msgid "File in Use in Another Window"
+msgstr "Archivo en uso en otra ventana"
+
+msgid "&Support..."
+msgstr "&Asistencia…"
+
+msgid "&Close"
+msgstr "&Cerrar"
+
+msgid "Version %d.%d.%d (%d:%s) [%s] %s"
+msgstr "Versión %d.%d.%d (%d:%s) [%s] %s"
+
+msgid "Warning"
+msgstr "Aviso"
+
+msgid "Warning: Temporary File Chosen"
+msgstr "Aviso de archivo temporal seleccionado"
+
+msgid "DiffMerge has selected external tool '"
+msgstr "DiffMerge ha elegido la herramienta externa «"
+
+msgid "' for files of this type.\n"
+msgstr "» para este tipo de archivo.\n"
+
+msgid "Do you want to use this tool?  (Select NO to open with DiffMerge.)\n"
+msgstr "¿Quieres usar esta herramienta? (Elige No para abrir con DiffMerge).\n"
+
+msgid "Lines:"
+msgstr "Líneas:"
+
+msgid "DiffMerge Options"
+msgstr "Opciones de DiffMerge"
+
+msgid "File Windows"
+msgstr "Ventanas de archivos"
+
+msgid "Rulesets"
+msgstr "Reglas"
+
+msgid "Detail Level"
+msgstr "Nivel de detalle"
+
+msgid "Line Colors"
+msgstr "Colores de línea"
+
+msgid "Intra-Line Colors"
+msgstr "Colores dentro de la línea"
+
+msgid "Other Colors"
+msgstr "Otros colores"
+
+msgid "Folder Windows"
+msgstr "Ventanas de carpetas"
+
+msgid "Folder Filters"
+msgstr "Filtros de carpetas"
+
+msgid "Folder Colors"
+msgstr "Colores de carpetas"
+
+msgid "Equivalence Mode"
+msgstr "Modo de equivalencia"
+
+msgid "Appearance"
+msgstr "Aspecto"
+
+msgid "Messages"
+msgstr "Mensajes"
+
+msgid "Explorer Integration"
+msgstr "Integración con el Explorador"
+
+msgid "External Tools"
+msgstr "Herramientas externas"
+
+msgid "....Rulesets"
+msgstr "....Reglas"
+
+msgid "....Detail Level"
+msgstr "....Nivel de detalle"
+
+msgid "....Line Colors"
+msgstr "....Colores de línea"
+
+msgid "....Intra-Line Colors"
+msgstr "....Colores dentro de la línea"
+
+msgid "....Other Colors"
+msgstr "....Otros colores"
+
+msgid "....Folder Filters"
+msgstr "....Filtros de carpetas"
+
+msgid "....Folder Colors"
+msgstr "....Colores de carpetas"
+
+msgid "....Equivalence Mode"
+msgstr "....Modo de equivalencia"
+
+msgid "Window Font"
+msgstr "Tipo de letra de la ventana"
+
+msgid "&Choose..."
+msgstr "&Elegir…"
+
+msgid "Printer Font"
+msgstr "Tipo de letra de impresión"
+
+msgid "Window Options"
+msgstr "Opciones de ventana"
+
+msgid "&Check for Modified Files/Folders when Folder Windows are Activated"
+msgstr "&Comprobar cambios en archivos y carpetas al activar la ventana de carpetas"
+
+msgid "Restore Defaults"
+msgstr "Restablecer valores por omisión"
+
+msgid "Filename Filters"
+msgstr "Filtros de nombres de archivo"
+
+msgid "Use File Suffi&x Filters"
+msgstr "Filtrar por &extensión"
+
+msgid "Use &Filename Filters"
+msgstr "Filtrar por &nombre de archivo"
+
+msgid "Use &Sub-folder Filters"
+msgstr "Filtrar por &subcarpeta"
+
+msgid "&Ignore Case in Patterns"
+msgstr "&Ignorar mayúsculas y minúsculas en patrones"
+
+msgid "&Ignore Case when Matching Rows"
+msgstr "&Ignorar mayúsculas y minúsculas al comparar filas"
+
+msgid "These colors are used in Dark Mode.\nSwitch the Appearance to Light to edit the light colors."
+msgstr "Estos colores se usan en modo oscuro.\nCambia al modo claro para editar sus colores."
+
+msgid "These colors are used in Light Mode.\nSwitch the Appearance to Dark to edit the dark colors."
+msgstr "Estos colores se usan en modo claro.\nCambia al modo oscuro para editar sus colores."
+
+msgid "Color Scheme for Folder Windows"
+msgstr "Colores de las ventanas de carpetas"
+
+msgid "Foreground"
+msgstr "Texto"
+
+msgid "Background"
+msgstr "Fondo"
+
+msgid "&Different"
+msgstr "&Diferentes"
+
+msgid "Equi&valent Files"
+msgstr "Archivos e&quivalentes"
+
+msgid "Identical"
+msgstr "Idénticos"
+
+msgid "&Folders"
+msgstr "&Carpetas"
+
+msgid "&Peerless"
+msgstr "&Sin pareja"
+
+msgid "E&rrors"
+msgstr "E&rrores"
+
+msgid "Quick Matching"
+msgstr "Comparación rápida"
+
+msgid "Enable Quick Match (file size only) for suffixes:"
+msgstr "Comparar solo el tamaño de archivos con estas extensiones:"
+
+msgid "E&xact Match Only -- No File Equivalence Testing"
+msgstr "Solo coincidencia e&xacta, sin comprobar equivalencias"
+
+msgid "Exact Match or &Simple File Equivalence Testing"
+msgstr "Comparación exacta o equivalencia &simple"
+
+msgid "Exact Match or &Ruleset-based File Equivalence Testing"
+msgstr "Comparación exacta o equivalencia por &reglas"
+
+msgid "File Equivalence Mode"
+msgstr "Modo de equivalencia de archivos"
+
+msgid "Simple File Equivalence"
+msgstr "Equivalencia simple"
+
+msgid "&Ignore Differences in Line Termination Characters"
+msgstr "&Ignorar diferencias de fin de línea"
+
+msgid "Ignore &Whitespace Differences"
+msgstr "Ignorar diferencias de &espaciado"
+
+msgid "Treat &TABs as Whitespace"
+msgstr "Tratar las &tabulaciones como espacios"
+
+msgid "Ruleset-based File Equivalence"
+msgstr "Equivalencia por reglas"
+
+msgid "&Allow Default Ruleset (See Help)"
+msgstr "&Permitir las reglas por omisión (ver ayuda)"
+
+msgid "File Si&ze Limit (MB)"
+msgstr "Tamaño &máximo (MB)"
+
+msgid "&Help..."
+msgstr "A&yuda…"
+
+msgid "&Check for Modified Files when File Diff/Merge Windows are Activated"
+msgstr "&Comprobar cambios al activar ventanas de comparación o fusión"
+
+msgid "&Print Files Interleaved (1a, 1b, 1c, 2a, 2b, ...)"
+msgstr "&Imprimir líneas intercaladas (1a, 1b, 1c, 2a, 2b, …)"
+
+msgid "&Require Final EOL when Saving Files"
+msgstr "&Exigir un salto de línea final al guardar"
+
+msgid "&Enable Auto Save"
+msgstr "Activar &guardado automático"
+
+msgid "Edit &Interval"
+msgstr "&Intervalo de edición"
+
+msgid "Automatically Ad&vance to Next Change after Apply Change Command"
+msgstr "&Avanzar al cambio siguiente tras aplicar un cambio"
+
+msgid "Overall Line Colors"
+msgstr "Colores generales de línea"
+
+msgid "&Identical Lines"
+msgstr "Líneas &idénticas"
+
+msgid "Changes in\n&File Diff Windows"
+msgstr "Cambios en\n&comparaciones"
+
+msgid "&Matching Changes in\nFile Merge Windows"
+msgstr "Cambios &coincidentes\nen fusiones"
+
+msgid "&Non-Matching Changes"
+msgstr "Cambios &distintos"
+
+msgid "&Conflicts"
+msgstr "Con&flictos"
+
+msgid "File Diff Window Preview"
+msgstr "Vista previa de comparación"
+
+msgid "File Merge Window Preview"
+msgstr "Vista previa de fusión"
+
+msgid "Intra-Line Colors within Changed Lines"
+msgstr "Colores dentro de las líneas modificadas"
+
+msgid "Foreground\n(Important)"
+msgstr "Texto\n(importante)"
+
+msgid "Foreground\n(Unimportant)"
+msgstr "Texto\n(sin importancia)"
+
+msgid "Intra-Line\nBackground"
+msgstr "Fondo dentro\nde la línea"
+
+msgid "Overall Line\nBackground"
+msgstr "Fondo de la\nlínea completa"
+
+msgid "&Identical Content\nwithin Changed Lines"
+msgstr "Contenido &idéntico\nen líneas modificadas"
+
+msgid "Color Scheme of Other Colors"
+msgstr "Otros colores"
+
+msgid "&Window"
+msgstr "&Ventana"
+
+msgid "&Lines Omitted\nfrom Analysis"
+msgstr "&Líneas excluidas\ndel análisis"
+
+msgid "&EOLs Omitted\nfrom Analysis"
+msgstr "&Finales de línea\nexcluidos del análisis"
+
+msgid "&Voids"
+msgstr "&Huecos"
+
+msgid "Line N&umbers"
+msgstr "&Números de línea"
+
+msgid "&Caret"
+msgstr "&Cursor"
+
+msgid "&Selection"
+msgstr "&Selección"
+
+msgid "Default Ruleset"
+msgstr "Reglas por omisión"
+
+msgid "The Default Ruleset is used when no Custom Ruleset matches."
+msgstr "Se usan cuando no coincide ninguna regla personalizada."
+
+msgid "Edi&t..."
+msgstr "Edi&tar…"
+
+msgid "Custom Rulesets"
+msgstr "Reglas personalizadas"
+
+msgid "Enable &Custom Rulesets"
+msgstr "Activar reglas &personalizadas"
+
+msgid "Automatically &Match Suffixes (Instead of Asking Me)"
+msgstr "Elegir por &extensión automáticamente sin preguntar"
+
+msgid "&Ignore Case When Matching File Suffixes"
+msgstr "&Ignorar mayúsculas y minúsculas en extensiones"
+
+msgid "&Require Complete Match (Must Match All Files)"
+msgstr "&Exigir coincidencia en todos los archivos"
+
+msgid "A&sk Me When Nothing Matches (Instead of Using Default)"
+msgstr "Pre&guntar si no hay coincidencias"
+
+msgid "&Add..."
+msgstr "&Añadir…"
+
+msgid "&Edit..."
+msgstr "&Editar…"
+
+msgid "&Delete"
+msgstr "E&liminar"
+
+msgid "C&lone"
+msgstr "&Duplicar"
+
+msgid "Move &Up"
+msgstr "&Subir"
+
+msgid "Move Do&wn"
+msgstr "&Bajar"
+
+msgid "&Lines Only"
+msgstr "Solo &líneas"
+
+msgid "Lines and C&haracter"
+msgstr "Líneas y &caracteres"
+
+msgid "&Analysis Detail Level"
+msgstr "Nivel de detalle del &análisis"
+
+msgid "&Disabled"
+msgstr "&Desactivado"
+
+msgid "&Simple"
+msgstr "&Simple"
+
+msgid "Com&plete"
+msgstr "Com&pleto"
+
+msgid "&Multi-Line Intra-Line Analysis Detail Level"
+msgstr "Detalle del análisis de caracteres en &varias líneas"
+
+msgid "Smoothing Thresholds"
+msgstr "Umbrales de suavizado"
+
+msgid "Intra-line Smoothing &Threshold"
+msgstr "&Umbral dentro de la línea"
+
+msgid "Inter-line Smoothing &Threshold"
+msgstr "&Umbral entre líneas"
+
+msgid "Use &System Setting"
+msgstr "Usar ajustes del &sistema"
+
+msgid "&Light"
+msgstr "&Claro"
+
+msgid "&Dark"
+msgstr "&Oscuro"
+
+msgid "&Appearance"
+msgstr "&Aspecto"
+
+msgid "Show Message Dialogs"
+msgstr "Mostrar avisos"
+
+msgid "&Show 'Files are Identical' Messages"
+msgstr "&Archivos idénticos"
+
+msgid "&Show 'Auto-Merge Conflicts' Messages"
+msgstr "&Conflictos de fusión automática"
+
+msgid "&Show 'Auto-Merge Result' Messages"
+msgstr "&Resultado de la fusión automática"
+
+msgid "&Show 'Reached EOF in Find Dialog' Messages"
+msgstr "&Fin de archivo al buscar"
+
+msgid "&Show 'Same Folder Warning' Messages"
+msgstr "&Carpetas iguales"
+
+msgid "&Show 'Same Files Warning' Messages"
+msgstr "&Archivos iguales"
+
+msgid "&Show 'Multiple Windows on Exit Warning' Messages"
+msgstr "&Varias ventanas al salir"
+
+msgid "&Show 'Using External Tool' Messages"
+msgstr "&Uso de herramienta externa"
+
+msgid "Personal Settings for Windows Explorer Integration"
+msgstr "Preferencias de integración con el Explorador de Windows"
+
+msgid "&Enable the DiffMerge Context Menu in Windows Explorer"
+msgstr "&Activar el menú contextual de DiffMerge en el Explorador de Windows"
+
+msgid "Restore Personal Defaults"
+msgstr "Restablecer preferencias personales"
+
+msgid "Enable E&xternal Tools"
+msgstr "Activar herramientas e&xternas"
+
+msgid "%s, %d Point"
+msgstr "%s, %d puntos"
+
+msgid "Support Information"
+msgstr "Información de asistencia"
+
+msgid "&Copy All"
+msgstr "&Copiar todo"
+
+msgid "Perform Auto-Merge"
+msgstr "Ejecutar fusión automática"
+
+msgid "Cancel Auto-Merge"
+msgstr "Cancelar fusión automática"
+
+msgid "Auto-Merge Task List"
+msgstr "Tareas de fusión automática"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Lines"
+msgstr "Líneas"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Conflict -- Decision Needed"
+msgstr "Conflicto pendiente de decisión"
+
+msgid "Conflict/Ignored by Auto-Merge"
+msgstr "Conflicto ignorado en la fusión automática"
+
+msgid "Conflict/Delete from Center"
+msgstr "Conflicto: eliminar del centro"
+
+msgid "Conflict/Insert from Left"
+msgstr "Conflicto: insertar desde la izquierda"
+
+msgid "Conflict/Insert from Right"
+msgstr "Conflicto: insertar desde la derecha"
+
+msgid "Conflict/Replace from Left"
+msgstr "Conflicto: reemplazar desde la izquierda"
+
+msgid "Conflict/Replace from Right"
+msgstr "Conflicto: reemplazar desde la derecha"
+
+msgid "Insert into Center from Left"
+msgstr "Insertar en el centro desde la izquierda"
+
+msgid "Insert into Center from Right"
+msgstr "Insertar en el centro desde la derecha"
+
+msgid "Delete from Center"
+msgstr "Eliminar del centro"
+
+msgid "Replace Center with Left"
+msgstr "Reemplazar el centro con la izquierda"
+
+msgid "Replace Center with Right"
+msgstr "Reemplazar el centro con la derecha"
+
+msgid "Have Auto-Merge Ignore this Conflict"
+msgstr "Ignorar este conflicto en la fusión automática"
+
+msgid "Defer Decision"
+msgstr "Decidir más tarde"
+
+msgid "Edit View (Merge Result)"
+msgstr "Edición (resultado de la fusión)"
+
+msgid "Edit View (File as Edited)"
+msgstr "Edición (archivo modificado)"
+
+msgid "Autosaving..."
+msgstr "Guardando automáticamente…"
+
+msgid "Autosaving...Done."
+msgstr "Guardado automático completado."
+
+msgid "Autosaving...Failed.  Turning off autosave in this window."
+msgstr "Error al guardar. Se desactivará el guardado automático en esta ventana."
+
+msgid "The following file(s) have been edited:\n\n"
+msgstr "Se han editado los siguientes archivos:\n\n"
+
+msgid "\nDo you want to discard your edits and reload?"
+msgstr "\n¿Descartar los cambios y volver a cargar?"
+
+msgid "Discard Your Changes?"
+msgstr "¿Descartar los cambios?"
+
+msgid "Notice"
+msgstr "Aviso"
+
+msgid "Files are identical or equivalent under the current RuleSet."
+msgstr "Los archivos son idénticos o equivalentes según las reglas actuales."
+
+msgid "The following file(s) have been changed by another application:\n\n"
+msgstr "Otra aplicación ha modificado los siguientes archivos:\n\n"
+
+msgid "\nWould you like to reload?"
+msgstr "\n¿Quieres volver a cargarlos?"
+
+msgid "Files Changed on Disk"
+msgstr "Archivos modificados en el disco"
+
+msgid "&Manual Alignment Markers..."
+msgstr "Marcadores de &alineación manual…"
+
+msgid "&Delete Alignment Marker"
+msgstr "&Eliminar marcador de alineación"
+
+msgid "Cu&t"
+msgstr "Cor&tar"
+
+msgid "&Copy"
+msgstr "&Copiar"
+
+msgid "&Paste"
+msgstr "&Pegar"
+
+msgid "Select &All"
+msgstr "Seleccionar &todo"
+
+msgid "&Select Change"
+msgstr "&Seleccionar cambio"
+
+msgid "Insert from Left (default)"
+msgstr "Insertar desde la izquierda (por omisión)"
+
+msgid "Delete This (default)"
+msgstr "Eliminar esto (por omisión)"
+
+msgid "Replace with Left (default)"
+msgstr "Reemplazar con la izquierda (por omisión)"
+
+msgid "Prepend from Left"
+msgstr "Anteponer desde la izquierda"
+
+msgid "Append from Left"
+msgstr "Añadir al final desde la izquierda"
+
+msgid "Insert (default)"
+msgstr "Insertar (por omisión)"
+
+msgid "Conflict (no default)"
+msgstr "Conflicto (sin opción por omisión)"
+
+msgid "Insert from Left"
+msgstr "Insertar desde la izquierda"
+
+msgid "Insert from Right"
+msgstr "Insertar desde la derecha"
+
+msgid "Insert from Right (default)"
+msgstr "Insertar desde la derecha (por omisión)"
+
+msgid "Delete This"
+msgstr "Eliminar esto"
+
+msgid "Prepend from Right"
+msgstr "Anteponer desde la derecha"
+
+msgid "Replace with Right"
+msgstr "Reemplazar con la derecha"
+
+msgid "Append from Right"
+msgstr "Añadir al final desde la derecha"
+
+msgid "Replace with Left"
+msgstr "Reemplazar con la izquierda"
+
+msgid "Replace with Right (default)"
+msgstr "Reemplazar con la derecha (por omisión)"
+
+msgid "Replace (default)"
+msgstr "Reemplazar (por omisión)"
+
+msgid "Prepend"
+msgstr "Anteponer"
+
+msgid "Append"
+msgstr "Añadir al final"
+
+msgid "Delete (default)"
+msgstr "Eliminar (por omisión)"
+
+msgid "Insert This (default)"
+msgstr "Insertar esto (por omisión)"
+
+msgid "Replace with This (default)"
+msgstr "Reemplazar con esto (por omisión)"
+
+msgid "Prepend This"
+msgstr "Anteponer esto"
+
+msgid "Append This"
+msgstr "Añadir esto al final"
+
+msgid "There are no changes to merge."
+msgstr "No hay cambios que fusionar."
+
+msgid "File Comparison Summary"
+msgstr "Resumen de la comparación de archivos"
+
+msgid "Open Pair in New DiffMerge Window"
+msgstr "Abrir el par en otra ventana de DiffMerge"
+
+msgid "Copy Left Pathname to Clipboard"
+msgstr "Copiar la ruta izquierda al portapapeles"
+
+msgid "Copy Right Pathname to Clipboard"
+msgstr "Copiar la ruta derecha al portapapeles"
+
+msgid "Copy File Left to Right"
+msgstr "Copiar archivo de izquierda a derecha"
+
+msgid "Copy File Right to Left"
+msgstr "Copiar archivo de derecha a izquierda"
+
+msgid "Copy Shortcut Left to Right"
+msgstr "Copiar acceso directo de izquierda a derecha"
+
+msgid "Copy Shortcut Right to Left"
+msgstr "Copiar acceso directo de derecha a izquierda"
+
+msgid "Copy Symlink Left to Right"
+msgstr "Copiar enlace simbólico de izquierda a derecha"
+
+msgid "Copy Symlink Right to Left"
+msgstr "Copiar enlace simbólico de derecha a izquierda"
+
+msgid "Copy Folder Left to Right"
+msgstr "Copiar carpeta de izquierda a derecha"
+
+msgid "Copy Folder Left to Right Recursively"
+msgstr "Copiar carpeta y contenido de izquierda a derecha"
+
+msgid "Copy Folder Right to Left"
+msgstr "Copiar carpeta de derecha a izquierda"
+
+msgid "Copy Folder Right to Left Recursively"
+msgstr "Copiar carpeta y contenido de derecha a izquierda"
+
+msgid "Export Cancelled!"
+msgstr "Exportación cancelada"
+
+msgid "File Comparison"
+msgstr "Comparación de archivos"
+
+msgid "Page: %d%c / %d"
+msgstr "Página: %d%c / %d"
+
+msgid "Folder Comparison"
+msgstr "Comparación de carpetas"
+
+msgid "Page: %d / %d"
+msgstr "Página: %d / %d"
+
+msgid "Automatic Merge"
+msgstr "Fusión automática"
+
+msgid "Help for Automatic Merge"
+msgstr "Ayuda de la fusión automática"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "Left Panel"
+msgstr "Panel izquierdo"
+
+msgid "Center Panel"
+msgstr "Panel central"
+
+msgid "Right Panel"
+msgstr "Panel derecho"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Omit"
+msgstr "Omitir"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Insert"
+msgstr "Insertar"
+
+msgid "Replace"
+msgstr "Reemplazar"
+
+msgid "Conflict"
+msgstr "Conflicto"
+
+msgid "Conflict/Delete"
+msgstr "Conflicto al eliminar"
+
+msgid "Auto-Merge Results"
+msgstr "Resultados de la fusión automática"
+
+msgid "Auto-Merge Performed the Following Actions:"
+msgstr "Acciones realizadas durante la fusión automática:"
+
+msgid "Changes"
+msgstr "Cambios"
+
+msgid "Conflicts"
+msgstr "Conflictos"
+
+msgid "Deleted from Center"
+msgstr "Eliminados del centro"
+
+msgid "Inserted from Left"
+msgstr "Insertados desde la izquierda"
+
+msgid "Replaced Center with Left"
+msgstr "Centro reemplazado con la izquierda"
+
+msgid "Inserted from Right"
+msgstr "Insertados desde la derecha"
+
+msgid "Replaced Center with Right"
+msgstr "Centro reemplazado con la derecha"
+
+msgid "Completely Ignored"
+msgstr "Ignorados por completo"
+
+msgid "Manual Alignment Markers"
+msgstr "Marcadores de alineación manual"
+
+msgid "Manual Alignment Marker Help"
+msgstr "Ayuda de los marcadores de alineación"
+
+msgid "Insert Alignment Marker"
+msgstr "Insertar marcador de alineación"
+
+msgid "&Line Numbers:"
+msgstr "&Números de línea:"
+
+msgid "&Insert"
+msgstr "&Insertar"
+
+msgid "Current Alignment Markers"
+msgstr "Marcadores de alineación actuales"
+
+msgid "Delete &All"
+msgstr "Eliminar &todo"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Shortcut Details"
+msgstr "Detalles del acceso directo"
+
+msgid "Symlink Details"
+msgstr "Detalles del enlace simbólico"
+
+msgid "Could not start external tool [%s]."
+msgstr "No se pudo iniciar la herramienta externa [%s]."
+
+msgid "Error launching external tool!"
+msgstr "Error al iniciar la herramienta externa."
+
+msgid "Show help"
+msgstr "Mostrar ayuda"
+
+msgid "Set descriptive caption for application title bar."
+msgstr "Definir el título descriptivo de la ventana."
+
+msgid "Dump diff output to file"
+msgstr "Guardar las diferencias en un archivo"
+
+msgid "Format output in UNIFIED format."
+msgstr "Usar el formato unificado."
+
+msgid "Ignore unimportant changes when dumping to file."
+msgstr "Ignorar los cambios sin importancia al exportar."
+
+msgid "Format output in HTML format."
+msgstr "Usar el formato HTML."
+
+msgid "Include intra-line changes in HTML format."
+msgstr "Incluir cambios dentro de las líneas en HTML."
+
+msgid "Side-by-Side HTML format."
+msgstr "Formato HTML en paralelo."
+
+msgid "Run 'Merge to Center Panel' after loading files."
+msgstr "Ejecutar «Fusionar en el panel central» tras cargar los archivos."
+
+msgid "No splash screen [DEPRECATED]."
+msgstr "Sin pantalla de inicio [obsoleto]."
+
+msgid "Alternate pathname for saving 3-way merge result."
+msgstr "Ruta alternativa para guardar la fusión de tres archivos."
+
+msgid "Treat file 1 as Read-Only [DEPRECATED]."
+msgstr "Abrir el archivo 1 en modo de solo lectura [obsoleto]."
+
+msgid "Treat file 2 as Read-Only."
+msgstr "Abrir el archivo 2 en modo de solo lectura."
+
+msgid "Treat file 3 as Read-Only [DEPRECATED]."
+msgstr "Abrir el archivo 3 en modo de solo lectura [obsoleto]."
+
+msgid "Shell/Explorer flag; forces Open File/Folder Dialog to appear."
+msgstr "Opción del Explorador que fuerza la apertura del selector de archivos o carpetas."
+
+msgid "Set display title for panel 1."
+msgstr "Definir el título del panel 1."
+
+msgid "Set display title for panel 2."
+msgstr "Definir el título del panel 2."
+
+msgid "Set display title for panel 3."
+msgstr "Definir el título del panel 3."
+
+msgid "Ignored Option: '--title%d' requires at least %d pathnames.  "
+msgstr "Opción ignorada: «--title%d» requiere al menos %d rutas.  "
+
+msgid "Ignored Option: '-ro2' requires at least 2 pathnames."
+msgstr "Opción ignorada: «-ro2» requiere al menos dos rutas."
+
+msgid "File (%s) not found.  "
+msgstr "No se encontró el archivo (%s).  "
+
+msgid "Pathnames must be all files or all folders.  "
+msgstr "Todas las rutas deben ser de archivos o todas de carpetas.  "
+
+msgid "3 pathname option only applies to files, not folders."
+msgstr "Solo se pueden indicar tres rutas para archivos."
+
+msgid "Ignored Option: '--merge' only applies to 3 file merges.  "
+msgstr "Opción ignorada: «--merge» requiere tres archivos.  "
+
+msgid "Ignored Option: '--result' only applies to 3 file merges.  "
+msgstr "Opción ignorada: «--result» requiere tres archivos.  "
+
+msgid "Ignored Option: '--ro2' only applies to files, not folders."
+msgstr "Opción ignorada: «--ro2» solo se aplica a archivos."
+
+msgid "Ignored Option: '--ro2' only applies when are files given."
+msgstr "Opción ignorada: «--ro2» requiere archivos."
+
+msgid "Option '--diff' requires 2 files or 2 folders."
+msgstr "«--diff» requiere dos archivos o dos carpetas."
+
+msgid "Pathname given to '--diff' must not match input files."
+msgstr "La ruta de «--diff» debe ser distinta de los archivos de entrada."
+
+msgid "Options:\n"
+msgstr "Opciones:\n"
+
+msgid "Batch Options:\n"
+msgstr "Opciones por lotes:\n"
+
+msgid "Shortcut '%s' does not refer to a filesystem object.  "
+msgstr "El acceso directo «%s» no apunta a un elemento del sistema de archivos.  "
+
+msgid "There was a problem printing."
+msgstr "Se ha producido un error al imprimir."
+
+msgid "Printing"
+msgstr "Impresión"
+
+msgid "There was a problem preparing preview."
+msgstr "No se pudo preparar la vista previa."
+
+msgid "Previewing"
+msgstr "Preparando vista previa"
+
+msgid "Print Preview"
+msgstr "Vista previa de impresión"
+
+msgid "Do you want to save your changes in this window?"
+msgstr "¿Guardar los cambios de esta ventana?"
+
+msgid "File has been modified."
+msgstr "Se ha modificado el archivo."
+
+msgid "Do You Want to Abort the Merge?"
+msgstr "¿Cancelar la fusión?"
+
+msgid "&File"
+msgstr "&Archivo"
+
+msgid "&Edit"
+msgstr "&Edición"
+
+msgid "&View"
+msgstr "&Visualización"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "&Tools"
+msgstr "&Herramientas"
+
+msgid "&Help"
+msgstr "A&yuda"
+
+msgid "Choose Ruleset"
+msgstr "Elegir reglas"
+
+msgid "Available Rulesets"
+msgstr "Reglas disponibles"
+
+msgid "Use Default Ruleset"
+msgstr "Usar reglas por omisión"
+
+msgid "Choose Character Encoding"
+msgstr "Elegir codificación"
+
+msgid "Choose Character Encoding for %s"
+msgstr "Elegir codificación para %s"
+
+msgid "Available Character Encodings"
+msgstr "Codificaciones disponibles"
+
+msgid "Use System Default"
+msgstr "Usar la del sistema"
+
+msgid "File Previews"
+msgstr "Vistas previas de archivos"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "OK"
+msgstr "Aceptar"
+
+msgid "Please make a selection."
+msgstr "Selecciona una opción."
+
+msgid "Error Loading File Preview"
+msgstr "Error al cargar la vista previa"
+
+msgid "Invalid Pattern"
+msgstr "Patrón no válido"
+
+msgid "Comment"
+msgstr "Comentario"
+
+msgid "Literal"
+msgstr "Literal"
+
+msgid " (Escape character %c)"
+msgstr " (carácter de escape %c)"
+
+msgid "%s: %s to %s or EOL%s"
+msgstr "%s: de %s a %s o fin de línea%s"
+
+msgid "%s: %s to %s%s"
+msgstr "%s: de %s a %s%s"
+
+msgid "%s: %s to EOL%s"
+msgstr "%s: de %s a fin de línea%s"
+
+msgid "Invalid Context"
+msgstr "Contexto no válido"
+
+msgid "Context Boundaries"
+msgstr "Límites del contexto"
+
+msgid "&Start Pattern:"
+msgstr "Patrón &inicial:"
+
+msgid "Start Pattern cannot be blank."
+msgstr "El patrón inicial no puede estar vacío."
+
+msgid "Esc&ape Character:"
+msgstr "Carácter de &escape:"
+
+msgid "End &Pattern:"
+msgstr "&Patrón final:"
+
+msgid "End Pattern cannot be blank or Ends at EOL must be checked."
+msgstr "Introduce el patrón final o marca la opción de fin de línea."
+
+msgid "Ends at &EOL"
+msgstr "Termina al &final de la línea"
+
+msgid "Context Guidelines"
+msgstr "Criterios del contexto"
+
+msgid "Classify Differences as &Important"
+msgstr "Clasificar diferencias como &importantes"
+
+msgid "&Line Termination is Important"
+msgstr "Distinguir &finales de línea"
+
+msgid "&Case is Important"
+msgstr "Distinguir &mayúsculas y minúsculas"
+
+msgid "&Whitespace is Important"
+msgstr "Distinguir &espacios en blanco"
+
+msgid "Invalid Entry"
+msgstr "Entrada no válida"
+
+msgid "Each Line Matching: %s"
+msgstr "Cada línea que coincida con %s"
+
+msgid "%d Lines at Each Match of: %s"
+msgstr "%d líneas por cada coincidencia de %s"
+
+msgid "&Pattern"
+msgstr "&Patrón"
+
+msgid "Pattern cannot be blank."
+msgstr "El patrón no puede estar vacío."
+
+msgid "&Blank Line"
+msgstr "Línea en &blanco"
+
+msgid "Pa&ge Break"
+msgstr "Salto de &página"
+
+msgid "&Lines To Skip"
+msgstr "&Líneas que omitir"
+
+msgid "Copy of %s"
+msgstr "Copia de %s"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Character Encodings"
+msgstr "Codificaciones"
+
+msgid "Lines to Omit"
+msgstr "Líneas que omitir"
+
+msgid "Line Handling"
+msgstr "Tratamiento de líneas"
+
+msgid "Content Handling"
+msgstr "Tratamiento del contenido"
+
+msgid "&Ruleset Name"
+msgstr "&Nombre del conjunto de reglas"
+
+msgid "Error: Ruleset Name Cannot be Blank"
+msgstr "El nombre de las reglas no puede estar vacío."
+
+msgid "&File Suffixes"
+msgstr "E&xtensiones de archivo"
+
+msgid "Error: Suffix List Cannot be Blank"
+msgstr "La lista de extensiones no puede estar vacía."
+
+msgid "Line Termination"
+msgstr "Fin de línea"
+
+msgid "&Ignore/Strip All Line Termination Characters"
+msgstr "&Ignorar todos los caracteres de fin de línea"
+
+msgid "Line Matching"
+msgstr "Comparación de líneas"
+
+msgid "Ignore/Fold &Case when Matching Lines"
+msgstr "Ignorar &mayúsculas y minúsculas al comparar líneas"
+
+msgid "Ignore/Strip &Whitespace when Matching Lines"
+msgstr "Ignorar &espacios al comparar líneas"
+
+msgid "Also Ignore/Strip &TABs when Matching Lines"
+msgstr "Ignorar también &tabulaciones al comparar líneas"
+
+msgid "Automatic Character Encoding Detection"
+msgstr "Detección automática de la codificación"
+
+msgid "Search for Unicode BOM"
+msgstr "Buscar marca BOM de Unicode"
+
+msgid "Use System Local/&Default Encoding"
+msgstr "Usar la codificación &predeterminada del sistema"
+
+msgid "Ask for Each &Window"
+msgstr "Preguntar por cada &ventana"
+
+msgid "Ask for Each &File in Each Window"
+msgstr "Preguntar por cada &archivo de cada ventana"
+
+msgid "Use &Named Encoding Below"
+msgstr "Usar la &codificación indicada abajo"
+
+msgid "Use &Named Encoding Below with 1 Alternate"
+msgstr "Usar la &codificación indicada y una alternativa"
+
+msgid "Use &Named Encoding Below with 2 Alternates"
+msgstr "Usar la &codificación indicada y dos alternativas"
+
+msgid "Fallback Character Encoding Options"
+msgstr "Opciones de codificación alternativas"
+
+msgid "Try Named &Character Encodings"
+msgstr "Probar las &codificaciones indicadas"
+
+msgid "Matched Contexts"
+msgstr "Contextos coincidentes"
+
+msgid "Default Context Guidelines"
+msgstr "Criterios del contexto por omisión"
+
+msgid "Classify Differences as &Important (Always Highlight)"
+msgstr "Clasificar diferencias como &importantes (resaltar siempre)"
+
+msgid "Patterns for Lines to Omit"
+msgstr "Patrones de líneas que se omitirán"
+
+msgid "Folder Window Equivalence Settings"
+msgstr "Ajustes de equivalencia para carpetas"
+
+msgid "Ignore/Fold &Case"
+msgstr "Ignorar &mayúsculas y minúsculas"
+
+msgid "Ignore/Strip &Whitespace"
+msgstr "Ignorar &espacios"
+
+msgid "Also Ignore/Strip &TABs"
+msgstr "Ignorar también &tabulaciones"
+
+msgid "New Ruleset"
+msgstr "Nuevo conjunto de reglas"
+
+msgid "Edit Ruleset: %s"
+msgstr "Editar reglas: %s"
+
+msgid "Edit Default Ruleset"
+msgstr "Editar reglas por omisión"
+
+msgid "Define New Context"
+msgstr "Definir contexto"
+
+msgid "Edit Context"
+msgstr "Editar contexto"
+
+msgid "Add New Pattern"
+msgstr "Añadir patrón"
+
+msgid "Edit Pattern"
+msgstr "Editar patrón"
+
+msgid "C/C++/C# Source"
+msgstr "Código C/C++/C#"
+
+msgid "Visual Basic Source"
+msgstr "Código Visual Basic"
+
+msgid "Python Source"
+msgstr "Código Python"
+
+msgid "Java Source"
+msgstr "Código Java"
+
+msgid "Text Files"
+msgstr "Archivos de texto"
+
+msgid "UTF-8 Text Files"
+msgstr "Archivos de texto UTF-8"
+
+msgid "XML Files"
+msgstr "Archivos XML"
+
+msgid "DEBUGGING Test Files"
+msgstr "Archivos de prueba para depuración"
+
+msgid "Invalid Value!"
+msgstr "Valor no válido"
+
+msgid "&Don't show this message again."
+msgstr "&No volver a mostrar este mensaje."
+
+msgid "Length of file data must be a multiple of 4 for encoding '%s'."
+msgstr "La longitud de los datos debe ser múltiplo de 4 para la codificación «%s»."
+
+msgid "File has 4 NUL bytes at byte offset %d; this is not valid for encoding '%s'."
+msgstr "El archivo tiene 4 bytes NUL en la posición %d, lo que no es válido para «%s»."
+
+msgid "Length of file data must be a multiple of 2 for encoding '%s'."
+msgstr "La longitud de los datos debe ser múltiplo de 2 para la codificación «%s»."
+
+msgid "File has 2 NUL bytes at byte offset %d; this is not valid for encoding '%s'."
+msgstr "El archivo tiene 2 bytes NUL en la posición %d, lo que no es válido para «%s»."
+
+msgid "File has a NUL byte at offset %d; this is not valid for encoding '%s'."
+msgstr "El archivo tiene un byte NUL en la posición %d, lo que no es válido para «%s»."
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "Error: Pattern cannot be blank."
+msgstr "El patrón no puede estar vacío."
+
+msgid "Invalid Pattern!"
+msgstr "Patrón no válido"
+
+msgid "Diff"
+msgstr "Comparación"
+
+msgid "Merge"
+msgstr "Fusión"
+
+msgid "&Name"
+msgstr "&Nombre"
+
+msgid "Error: Tool Name Cannot be Blank"
+msgstr "El nombre de la herramienta no puede estar vacío."
+
+msgid "&2-Way File Diffing"
+msgstr "&Comparación de dos archivos"
+
+msgid "&Enable External Tool for File Diffing"
+msgstr "&Activar herramienta externa para comparar archivos"
+
+msgid "&Pathname to External Tool"
+msgstr "&Ruta de la herramienta externa"
+
+msgid "Error: Diff Executable Pathname Cannot be Blank"
+msgstr "La ruta del ejecutable de comparación no puede estar vacía."
+
+msgid "&Command Line Arguments for External Tool"
+msgstr "&Argumentos de la línea de comandos para la herramienta externa"
+
+msgid "Insert Argument Placeholder Variables for:"
+msgstr "Insertar variables para los siguientes argumentos:"
+
+msgid "Pathnames:"
+msgstr "Rutas:"
+
+msgid "Left"
+msgstr "Izquierda"
+
+msgid "Right"
+msgstr "Derecha"
+
+msgid "Labels:"
+msgstr "Etiquetas:"
+
+msgid "&3-Way File Merging"
+msgstr "&Fusión de tres archivos"
+
+msgid "&Enable External Tool for File Merging"
+msgstr "&Activar herramienta externa para fusionar archivos"
+
+msgid "Error: Merge Executable Pathname Cannot be Blank"
+msgstr "La ruta del ejecutable de fusión no puede estar vacía."
+
+msgid "Working"
+msgstr "Trabajo"
+
+msgid "Baseline"
+msgstr "Base"
+
+msgid "Other"
+msgstr "Otro"
+
+msgid "Destination"
+msgstr "Destino"
+
+msgid "New External Tool"
+msgstr "Nueva herramienta externa"
+
+msgid "Edit External Tool: %s"
+msgstr "Editar herramienta externa: %s"
+
+msgid "Light and Dark each have their own set of colors.\nThe color pages always show the colors of the appearance\nthat is currently in use."
+msgstr "Cada modo tiene su propia paleta de colores.\nLas páginas de colores muestran los del modo\nque se está utilizando."
+
