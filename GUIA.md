@@ -2,6 +2,14 @@
 
 **SourceGear** desarrolla [DiffMerge](https://github.com/sourcegear/diffmerge). Este proyecto comunitario traduce la versión abierta en desarrollo. [Descarga el código y la traducción](https://github.com/kaoskinkae/DiffMerge-es/archive/refs/heads/main.zip).
 
+## Fondo blanco en DiffMerge ES
+
+1. Abre **DiffMerge → Preferencias…** y selecciona **Aspecto** en la barra lateral.
+2. Marca **Claro** y pulsa **OK**. La ventana principal tendrá fondo blanco.
+3. Para volver al fondo oscuro, selecciona **Oscuro**. Si prefieres que DiffMerge siga el aspecto de macOS, elige **Usar ajustes del sistema**.
+
+Este ajuste solo afecta a DiffMerge. Cada modo tiene su propia paleta. Para ajustar el resaltado de las diferencias sobre fondo blanco, activa primero **Claro** y vuelve a **Preferencias → Ventanas de archivos → Colores de línea**.
+
 ## Comparar dos archivos plist sin tocar los originales
 
 Si ya tienes DiffMerge en Aplicaciones y Python 3.8 o posterior, puedes usar esta utilidad con la aplicación que tienes instalada. No necesitas compilar la traducción para comparar archivos.
