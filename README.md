@@ -1,8 +1,8 @@
-# DiffMerge in Spanish
+# DiffMerge
 
 **[SourceGear](https://github.com/sourcegear/diffmerge)** develops DiffMerge. This independent Spanish translation targets the [5.0.0 development source at 22c356e](https://github.com/sourcegear/diffmerge/tree/22c356e3a8ebd8b8a6b24a4246f2fe9e48a52f66).
 
-[Descargar código y traducción](https://github.com/kaoskinkae/DiffMerge-es/archive/refs/heads/main.zip) · [Guía en castellano](GUIA.md) · [Spanish catalog](es.po) · [Original releases](https://github.com/sourcegear/diffmerge/releases)
+[Release 5.0.0-dev](https://github.com/kaoskinkae/DiffMerge/releases/tag/v5.0.0-dev) · [Download ZIP](https://github.com/kaoskinkae/DiffMerge/releases/download/v5.0.0-dev/DiffMerge-5.0.0-dev.zip) · [Guía en castellano](GUIA.md) · [Spanish catalog](es.po) · [Original releases](https://github.com/sourcegear/diffmerge/releases)
 
 **[Submitted to SourceGear for review · issue #15](https://github.com/sourcegear/diffmerge/issues/15)** on 14 December 2026. [Download the submitted catalog and integration ZIP](https://github.com/user-attachments/files/36305113/DiffMerge-es-catalogo.zip). Official inclusion is pending.
 
