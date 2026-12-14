@@ -1,0 +1,41 @@
+diff --git a/sgdm3/src/Config/ConfigExecutable.Apple.inc b/sgdm3/src/Config/ConfigExecutable.Apple.inc
+index 781465d..d174de5 100644
+--- a/sgdm3/src/Config/ConfigExecutable.Apple.inc
++++ b/sgdm3/src/Config/ConfigExecutable.Apple.inc
+@@ -44,7 +44,7 @@ OSX_RELEASE:=$(shell uname -v)
+ ##################################################################
+ 
+ ifeq ($(MODE),Release)
+-default:	$(DMG)
++default:	$(TARGET)
+ else
+ default:	$(TARGET)
+ endif
+diff --git a/sgdm3/src/gui/gui_app.cpp b/sgdm3/src/gui/gui_app.cpp
+index d58651b..47bf2d1 100644
+--- a/sgdm3/src/gui/gui_app.cpp
++++ b/sgdm3/src/gui/gui_app.cpp
+@@ -3,6 +3,8 @@
+ 
+ #include <ConfigPch.h>
+ #include <ConfigDcl.h>
++#include <wx/translation.h>
++#include <wx/stdpaths.h>
+ #include <util.h>
+ #include <rs.h>
+ #include <fim.h>
+@@ -165,6 +167,14 @@ int gui_app::OnExit(void)
+ 
+ bool gui_app::OnInit(void)
+ {
++#ifdef __WXMAC__
++    // Load the bundled Spanish catalog before creating the first window.
++    wxFileTranslationsLoader::AddCatalogLookupPathPrefix(wxStandardPaths::Get().GetResourcesDir());
++    wxTranslations* translations = new wxTranslations();
++    wxTranslations::Set(translations);
++    translations->SetLanguage("es");
++    translations->AddCatalog("diffmerge");
++#endif
+ 	wxLog::SetTimestamp(_T(""));	// turn off printing of timestamp in log messages (primarily for gtk)
+ #ifdef DEBUG
+ 	// TODO see if we can move these AddTraceMask's to gui_app::gui_app()
