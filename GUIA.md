@@ -1,6 +1,6 @@
 # DiffMerge en castellano
 
-**SourceGear** desarrolla [DiffMerge](https://github.com/sourcegear/diffmerge). Este proyecto comunitario traduce la versión abierta en desarrollo. [Descarga el código y la traducción](https://github.com/kaoskinkae/DiffMerge-es/archive/refs/heads/main.zip).
+**SourceGear** desarrolla [DiffMerge](https://github.com/sourcegear/diffmerge). Este proyecto comunitario traduce la versión abierta en desarrollo. [Descarga el código y la traducción](https://github.com/kaoskinkae/DiffMerge/releases/download/v5.0.0-dev/DiffMerge-5.0.0-dev.zip).
 
 ## Fondo blanco en DiffMerge ES
 
