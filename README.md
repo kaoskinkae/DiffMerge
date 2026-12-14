@@ -6,6 +6,12 @@
 
 **[Submitted to SourceGear for review · issue #15](https://github.com/sourcegear/diffmerge/issues/15)** on 14 December 2026. [Download the submitted catalog and integration ZIP](https://github.com/user-attachments/files/36305113/DiffMerge-es-catalogo.zip). Official inclusion is pending.
 
+## Light and dark modes
+
+For a white background, open **DiffMerge → Preferencias… → Aspecto**, select **Claro** and click **OK**. Select **Oscuro** for dark mode or **Usar ajustes del sistema** to follow macOS. This preference only affects DiffMerge.
+
+[Instrucciones en castellano](GUIA.md#fondo-blanco-en-diffmerge-es)
+
 ## Choose your workflow
 
 | Goal | Use |
@@ -36,7 +42,7 @@ The example targets Intel. The patch forces Spanish for evaluation. An upstream 
 
 ## Validation
 
-The catalog compiler checks format variables, shortcuts, line breaks and gettext round trips. An Intel build compiled locally and a separate wxWidgets loader test returned “Archivo” for the File menu. Full visual review remains open. Report clipped labels with a screenshot using sample files only.
+The catalog compiler checks format variables, shortcuts, line breaks and gettext round trips. An Intel build compiled locally and a separate wxWidgets loader test returned “Archivo” for the File menu. On 14 December 2026, we confirmed the white main window, Spanish menus and file selection dialog, and opened two sample XML `.plist` files side by side in the Intel macOS development build. Other dialogs still need visual review. Report clipped labels with a screenshot using sample files only.
 
 ## Credits
 
